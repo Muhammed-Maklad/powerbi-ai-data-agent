@@ -23,11 +23,16 @@ def _env(name: str, default: str = "") -> str:
 @dataclass
 class Settings:
     # --- LLM ---
-    llm_provider: str = _env("LLM_PROVIDER", "rule_based")  # rule_based | openai | ollama
+    llm_provider: str = _env("LLM_PROVIDER", "rule_based")  # rule_based | openai | ollama | gemini
     llm_model: str = _env("LLM_MODEL", "rule-based-v1")
     llm_api_key: str = _env("LLM_API_KEY", "")
     llm_base_url: str = _env("LLM_BASE_URL", "")  # OpenAI-compatible endpoint / Ollama host
     llm_timeout_seconds: int = int(_env("LLM_TIMEOUT_SECONDS", "60"))
+    google_api_key: str = _env("GOOGLE_API_KEY", "")
+    google_project_display_name: str = _env("GOOGLE_PROJECT_DISPLAY_NAME", "")
+    google_project_name: str = _env("GOOGLE_PROJECT_NAME", "")
+    google_project_id: str = _env("GOOGLE_PROJECT_ID", "")
+    google_project_number: str = _env("GOOGLE_PROJECT_NUMBER", "")
 
     # --- Power BI ---
     pbi_mode: str = _env("PBI_MODE", "local")  # local | rest | xmla | desktop
@@ -62,6 +67,11 @@ class Settings:
         return {
             "llm_provider": self.llm_provider,
             "llm_model": self.llm_model,
+            "google_project_display_name": self.google_project_display_name,
+            "google_project_name": self.google_project_name,
+            "google_project_id": self.google_project_id,
+            "google_project_number": self.google_project_number,
+            "has_google_api_key": bool(self.google_api_key),
             "pbi_mode": self.pbi_mode,
             "pbi_dataset_id": self.pbi_dataset_id[:8] + "…" if self.pbi_dataset_id else "",
             "has_access_token": bool(self.pbi_access_token),

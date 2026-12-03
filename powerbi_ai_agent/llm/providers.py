@@ -8,6 +8,7 @@ Three providers:
 - ``OpenAICompatibleLLM`` — any OpenAI-compatible chat-completions API
   (OpenAI, Azure OpenAI, etc.) via httpx.
 - ``OllamaLLM`` — local Ollama server (http://localhost:11434).
+- ``GeminiLLM`` — Google Gemini through the Gemini API.
 
 The orchestrator uses the LLM for (a) natural-language answer
 composition and (b) optional intent refinement. Tool selection, DAX
@@ -108,8 +109,76 @@ class OllamaLLM(BaseLLM):
                            provider=self.provider_name)
 
 
+class GeminiLLM(BaseLLM):
+    provider_name = "gemini"
+
+    def __init__(self, api_key: str, model: str = "gemini-2.5-flash",
+                 timeout: int = 60):
+        if not api_key:
+            raise ValueError("GeminiLLM needs GOOGLE_API_KEY.")
+        self.api_key = api_key
+        self.model = model
+        self.timeout = timeout
+
+    def chat(self, messages: list[dict], **kwargs) -> LLMResponse:
+        import httpx
+
+        system_parts = [
+            message["content"] for message in messages
+            if message.get("role") == "system"
+        ]
+        contents = [
+            {
+                "role": "user" if message.get("role") == "user" else "model",
+                "parts": [{"text": message["content"]}],
+            }
+            for message in messages
+            if message.get("role") in {"user", "assistant"}
+        ]
+        body = {"contents": contents}
+        if system_parts:
+            body["system_instruction"] = {
+                "parts": [{"text": "\n\n".join(system_parts)}]
+            }
+
+        url = (
+            "https://generativelanguage.googleapis.com/v1beta/models/"
+            f"{self.model}:generateContent"
+        )
+        resp = httpx.post(
+            url,
+            headers={
+                "x-goog-api-key": self.api_key,
+                "Content-Type": "application/json",
+            },
+            json=body,
+            timeout=self.timeout,
+        )
+        resp.raise_for_status()
+        data = resp.json()
+
+        text = ""
+        candidates = data.get("candidates") or []
+        if candidates:
+            parts = candidates[0].get("content", {}).get("parts", [])
+            text = "".join(part.get("text", "") for part in parts)
+        usage = data.get("usageMetadata", {})
+        return LLMResponse(
+            text=text,
+            prompt_tokens=usage.get("promptTokenCount", 0),
+            completion_tokens=usage.get("candidatesTokenCount", 0),
+            model=self.model,
+            provider=self.provider_name,
+        )
+
+
 def build_llm(settings) -> BaseLLM:
     provider = (settings.llm_provider or "rule_based").lower()
+    if provider == "gemini":
+        return GeminiLLM(
+            api_key=settings.google_api_key or settings.llm_api_key,
+            model=settings.llm_model,
+            timeout=settings.llm_timeout_seconds)
     if provider == "openai":
         return OpenAICompatibleLLM(
             api_key=settings.llm_api_key,

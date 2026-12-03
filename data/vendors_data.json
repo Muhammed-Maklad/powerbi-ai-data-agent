@@ -1,0 +1,938 @@
+{
+  "title": "Vendors Market Intelligence — real public data",
+  "researched": "2026-12-02",
+  "vendors": [
+    {
+      "Vendor": "Cisco",
+      "HQ_Country_City": "USA (San Jose, CA)",
+      "Founded": 1984,
+      "Employees_Approx": "~86,200 at 26 Jul 2025; ~82,400 at 25 Jul 2026",
+      "FY_End": "July (last Sat)"
+    },
+    {
+      "Vendor": "Huawei",
+      "HQ_Country_City": "China (Shenzhen)",
+      "Founded": 1987,
+      "Employees_Approx": "213,000 (2025)",
+      "FY_End": "December (31 Dec)"
+    },
+    {
+      "Vendor": "Juniper Networks",
+      "HQ_Country_City": "USA (Sunnyvale, CA)",
+      "Founded": 1996,
+      "Employees_Approx": "11,271 (2024, last full year; defunct 2 Jul 2025)",
+      "FY_End": "December (31 Dec)"
+    },
+    {
+      "Vendor": "HPE (HPE Aruba)",
+      "HQ_Country_City": "USA (Spring/Houston area, TX)",
+      "Founded": 2015,
+      "Employees_Approx": "~67,000 at 31 Oct 2025",
+      "FY_End": "October (31 Oct)"
+    },
+    {
+      "Vendor": "Fortinet",
+      "HQ_Country_City": "USA (Sunnyvale, CA)",
+      "Founded": 2000,
+      "Employees_Approx": "15,109 (as of 1 Jan 2025); range ~14-15k",
+      "FY_End": "December (31 Dec)"
+    },
+    {
+      "Vendor": "Palo Alto Networks",
+      "HQ_Country_City": "USA (Santa Clara, CA)",
+      "Founded": 2005,
+      "Employees_Approx": "16,068 (FY2025); 21,921 in FY2026 after acquisitions",
+      "FY_End": "July (31 Jul)"
+    },
+    {
+      "Vendor": "Dell Technologies",
+      "HQ_Country_City": "USA (Round Rock, TX)",
+      "Founded": 1984,
+      "Employees_Approx": "~108,000 at 31 Jan 2025; ~97,000 at 30 Jan 2026",
+      "FY_End": "Jan/Feb (FY labelled by ending year)"
+    },
+    {
+      "Vendor": "Extreme Networks",
+      "HQ_Country_City": "USA (Morrisville, NC)",
+      "Founded": 1996,
+      "Employees_Approx": "~2,894 undated; ~2,881 in 2025 — range ~2,800-2,950",
+      "FY_End": "June (30 Jun)"
+    }
+  ],
+  "revenue": [
+    {
+      "Vendor": "Cisco",
+      "FY2021": 49.82,
+      "FY2022": 51.56,
+      "FY2023": 57.0,
+      "FY2024": 53.8,
+      "FY2025": 56.65,
+      "Currency": "USD bn",
+      "Notes": "Macrotrends, SEC 10-K-derived"
+    },
+    {
+      "Vendor": "Huawei",
+      "FY2021": 636.81,
+      "FY2022": 642.34,
+      "FY2023": 704.17,
+      "FY2024": 862.07,
+      "FY2025": 880.94,
+      "Currency": "CNY bn",
+      "Notes": "Huawei Annual Reports. USD disclosed: 2025 $126.02bn, 2024 $118.16bn, 2023 $99.45bn; 2021-22 USD not retrieved"
+    },
+    {
+      "Vendor": "Juniper Networks",
+      "FY2021": 4.74,
+      "FY2022": 5.3,
+      "FY2023": 5.56,
+      "FY2024": 5.07,
+      "FY2025": NaN,
+      "Currency": "USD bn",
+      "Notes": "No standalone FY2025 — acquired by HPE 2 Jul 2025, ~$14bn"
+    },
+    {
+      "Vendor": "HPE",
+      "FY2021": 27.78,
+      "FY2022": 28.5,
+      "FY2023": 29.14,
+      "FY2024": 30.13,
+      "FY2025": 34.3,
+      "Currency": "USD bn",
+      "Notes": "StockAnalysis, 10-K-derived"
+    },
+    {
+      "Vendor": "Fortinet",
+      "FY2021": 3.34,
+      "FY2022": 4.42,
+      "FY2023": 5.3,
+      "FY2024": 5.96,
+      "FY2025": 6.8,
+      "Currency": "USD bn",
+      "Notes": "StockAnalysis, 10-K-derived"
+    },
+    {
+      "Vendor": "Palo Alto Networks",
+      "FY2021": 4.26,
+      "FY2022": 5.5,
+      "FY2023": 6.89,
+      "FY2024": 8.03,
+      "FY2025": 9.22,
+      "Currency": "USD bn",
+      "Notes": "Macrotrends, SEC 10-K-derived"
+    },
+    {
+      "Vendor": "Dell Technologies",
+      "FY2021": 86.67,
+      "FY2022": 101.2,
+      "FY2023": 102.3,
+      "FY2024": 88.43,
+      "FY2025": 95.57,
+      "Currency": "USD bn",
+      "Notes": "FY2021 ended 29 Jan 2021. FY2026 (ended 30 Jan 2026) $113.54bn"
+    },
+    {
+      "Vendor": "Extreme Networks",
+      "FY2021": 1.01,
+      "FY2022": 1.11,
+      "FY2023": 1.31,
+      "FY2024": 1.12,
+      "FY2025": 1.14,
+      "Currency": "USD bn",
+      "Notes": "StockAnalysis, 10-K-derived"
+    }
+  ],
+  "segment_revenue": [
+    {
+      "Vendor": "Cisco",
+      "Segment": "Networking",
+      "FY2021": NaN,
+      "FY2022": 29.27,
+      "FY2023": 34.57,
+      "FY2024": 29.23,
+      "FY2025": 28.3,
+      "Currency": "USD bn",
+      "Notes": "2021 under current definition does not exist; old 'Secure, Agile Networks' $22.73bn, not comparable"
+    },
+    {
+      "Vendor": "Cisco",
+      "Segment": "Security",
+      "FY2021": 3.38,
+      "FY2022": 3.7,
+      "FY2023": 3.86,
+      "FY2024": 5.08,
+      "FY2025": 8.09,
+      "Currency": "USD bn",
+      "Notes": "FY2025 jump reflects Splunk acquisition (closed Mar 2024)"
+    },
+    {
+      "Vendor": "Huawei",
+      "Segment": "ICT Infrastructure",
+      "FY2021": NaN,
+      "FY2022": 353.98,
+      "FY2023": 362.0,
+      "FY2024": 369.9,
+      "FY2025": 375.01,
+      "Currency": "CNY bn",
+      "Notes": "2023 restated as 352.76 in 2024 report; 2024 restated as 365.42 in 2025 report"
+    },
+    {
+      "Vendor": "Huawei",
+      "Segment": "Consumer",
+      "FY2021": NaN,
+      "FY2022": 214.46,
+      "FY2023": 251.5,
+      "FY2024": 339.01,
+      "FY2025": 344.47,
+      "Currency": "CNY bn",
+      "Notes": ""
+    },
+    {
+      "Vendor": "Huawei",
+      "Segment": "Cloud Computing",
+      "FY2021": NaN,
+      "FY2022": 45.34,
+      "FY2023": 55.29,
+      "FY2024": 38.52,
+      "FY2025": 32.16,
+      "Currency": "CNY bn",
+      "Notes": ""
+    },
+    {
+      "Vendor": "Huawei",
+      "Segment": "Digital Power",
+      "FY2021": NaN,
+      "FY2022": 50.81,
+      "FY2023": 52.61,
+      "FY2024": 68.68,
+      "FY2025": 77.31,
+      "Currency": "CNY bn",
+      "Notes": ""
+    },
+    {
+      "Vendor": "Juniper Networks",
+      "Segment": "Enterprise (vertical)",
+      "FY2021": 1.67,
+      "FY2022": 2.02,
+      "FY2023": 2.56,
+      "FY2024": 2.34,
+      "FY2025": NaN,
+      "Currency": "USD bn",
+      "Notes": "Acquired 2025"
+    },
+    {
+      "Vendor": "Juniper Networks",
+      "Segment": "Service Provider (vertical)",
+      "FY2021": 1.84,
+      "FY2022": 1.89,
+      "FY2023": 1.84,
+      "FY2024": 1.5,
+      "FY2025": NaN,
+      "Currency": "USD bn",
+      "Notes": ""
+    },
+    {
+      "Vendor": "Juniper Networks",
+      "Segment": "Cloud (vertical)",
+      "FY2021": 1.23,
+      "FY2022": 1.39,
+      "FY2023": 1.16,
+      "FY2024": 1.24,
+      "FY2025": NaN,
+      "Currency": "USD bn",
+      "Notes": ""
+    },
+    {
+      "Vendor": "Juniper Networks",
+      "Segment": "Wide Area Networking (2024 solution)",
+      "FY2021": NaN,
+      "FY2022": NaN,
+      "FY2023": NaN,
+      "FY2024": 1.47,
+      "FY2025": NaN,
+      "Currency": "USD bn",
+      "Notes": "2024 only in source"
+    },
+    {
+      "Vendor": "Juniper Networks",
+      "Segment": "Data Center (2024 solution)",
+      "FY2021": NaN,
+      "FY2022": NaN,
+      "FY2023": NaN,
+      "FY2024": 0.81,
+      "FY2025": NaN,
+      "Currency": "USD bn",
+      "Notes": "2024 only"
+    },
+    {
+      "Vendor": "Juniper Networks",
+      "Segment": "Campus & Branch (2024 solution)",
+      "FY2021": NaN,
+      "FY2022": NaN,
+      "FY2023": NaN,
+      "FY2024": 1.17,
+      "FY2025": NaN,
+      "Currency": "USD bn",
+      "Notes": "2024 only"
+    },
+    {
+      "Vendor": "HPE",
+      "Segment": "Intelligent Edge / Networking",
+      "FY2021": 3.29,
+      "FY2022": 3.62,
+      "FY2023": 5.38,
+      "FY2024": 4.53,
+      "FY2025": 6.85,
+      "Currency": "USD bn",
+      "Notes": "FY2025 incl. Juniper from 2 Jul 2025 — break in series; FY2021-22 from Raymond James broker note"
+    },
+    {
+      "Vendor": "Fortinet",
+      "Segment": "Product",
+      "FY2021": 1.26,
+      "FY2022": 1.78,
+      "FY2023": 1.93,
+      "FY2024": 1.91,
+      "FY2025": 2.22,
+      "Currency": "USD bn",
+      "Notes": ""
+    },
+    {
+      "Vendor": "Fortinet",
+      "Segment": "Security subscription",
+      "FY2021": 1.13,
+      "FY2022": 1.43,
+      "FY2023": 1.9,
+      "FY2024": 2.32,
+      "FY2025": 2.63,
+      "Currency": "USD bn",
+      "Notes": ""
+    },
+    {
+      "Vendor": "Fortinet",
+      "Segment": "Technical support & other",
+      "FY2021": 0.96,
+      "FY2022": 1.21,
+      "FY2023": 1.48,
+      "FY2024": 1.73,
+      "FY2025": 1.95,
+      "Currency": "USD bn",
+      "Notes": ""
+    },
+    {
+      "Vendor": "Palo Alto Networks",
+      "Segment": "Product",
+      "FY2021": 1.12,
+      "FY2022": 1.36,
+      "FY2023": 1.58,
+      "FY2024": 1.6,
+      "FY2025": 1.8,
+      "Currency": "USD bn",
+      "Notes": ""
+    },
+    {
+      "Vendor": "Palo Alto Networks",
+      "Segment": "Subscription & support",
+      "FY2021": 3.14,
+      "FY2022": 4.14,
+      "FY2023": 5.31,
+      "FY2024": 6.42,
+      "FY2025": 7.42,
+      "Currency": "USD bn",
+      "Notes": ""
+    },
+    {
+      "Vendor": "Dell Technologies",
+      "Segment": "Infrastructure Solutions Group (ISG)",
+      "FY2021": NaN,
+      "FY2022": 34.37,
+      "FY2023": 38.36,
+      "FY2024": 33.89,
+      "FY2025": 43.59,
+      "Currency": "USD bn",
+      "Notes": "No standalone networking revenue; AI servers FY2024 $1.87bn, FY2025 $9.29bn"
+    },
+    {
+      "Vendor": "Extreme Networks",
+      "Segment": "Product",
+      "FY2021": 0.7,
+      "FY2022": 0.76,
+      "FY2023": 0.93,
+      "FY2024": 0.7,
+      "FY2025": 0.7,
+      "Currency": "USD bn",
+      "Notes": ""
+    },
+    {
+      "Vendor": "Extreme Networks",
+      "Segment": "Subscription & support",
+      "FY2021": 0.31,
+      "FY2022": 0.35,
+      "FY2023": 0.38,
+      "FY2024": 0.42,
+      "FY2025": 0.44,
+      "Currency": "USD bn",
+      "Notes": ""
+    }
+  ],
+  "market_share": [
+    {
+      "Market": "Ethernet switch",
+      "Year": "2024",
+      "Period": "Full-year",
+      "MarketSize_USD_bn": 41.8,
+      "Vendor": "Cisco",
+      "SharePct": 35.9,
+      "Rank": 1.0,
+      "Source_Note": "IDC 17 Mar 2025"
+    },
+    {
+      "Market": "Ethernet switch",
+      "Year": "2024",
+      "Period": "Full-year",
+      "MarketSize_USD_bn": 41.8,
+      "Vendor": "Huawei",
+      "SharePct": 10.5,
+      "Rank": 3.0,
+      "Source_Note": "IDC 17 Mar 2025"
+    },
+    {
+      "Market": "Ethernet switch",
+      "Year": "2024",
+      "Period": "Full-year",
+      "MarketSize_USD_bn": 41.8,
+      "Vendor": "HPE",
+      "SharePct": 5.8,
+      "Rank": NaN,
+      "Source_Note": "IDC 17 Mar 2025"
+    },
+    {
+      "Market": "Ethernet switch",
+      "Year": "2024",
+      "Period": "Full-year",
+      "MarketSize_USD_bn": 41.8,
+      "Vendor": "Arista",
+      "SharePct": 13.0,
+      "Rank": 2.0,
+      "Source_Note": "IDC 17 Mar 2025"
+    },
+    {
+      "Market": "Ethernet switch",
+      "Year": "2024",
+      "Period": "Full-year",
+      "MarketSize_USD_bn": 41.8,
+      "Vendor": "H3C",
+      "SharePct": 4.4,
+      "Rank": NaN,
+      "Source_Note": "IDC 17 Mar 2025"
+    },
+    {
+      "Market": "Ethernet switch",
+      "Year": "2025",
+      "Period": "Q4 only",
+      "MarketSize_USD_bn": 55.1,
+      "Vendor": "Cisco",
+      "SharePct": 27.6,
+      "Rank": 1.0,
+      "Source_Note": "IDC blog — Q4 only, NOT full-year"
+    },
+    {
+      "Market": "Ethernet switch",
+      "Year": "2025",
+      "Period": "Q4 only",
+      "MarketSize_USD_bn": 55.1,
+      "Vendor": "Huawei",
+      "SharePct": 10.6,
+      "Rank": 3.0,
+      "Source_Note": "IDC blog — Q4 only"
+    },
+    {
+      "Market": "Ethernet switch",
+      "Year": "2025",
+      "Period": "Q4 only",
+      "MarketSize_USD_bn": 55.1,
+      "Vendor": "HPE (incl. Juniper)",
+      "SharePct": 6.7,
+      "Rank": NaN,
+      "Source_Note": "IDC blog — Q4 only"
+    },
+    {
+      "Market": "Ethernet switch",
+      "Year": "2025",
+      "Period": "Q4 only",
+      "MarketSize_USD_bn": 55.1,
+      "Vendor": "Arista",
+      "SharePct": 12.6,
+      "Rank": 2.0,
+      "Source_Note": "IDC blog — Q4 only"
+    },
+    {
+      "Market": "Enterprise router",
+      "Year": "2024",
+      "Period": "Full-year",
+      "MarketSize_USD_bn": 13.3,
+      "Vendor": "Huawei",
+      "SharePct": 29.22,
+      "Rank": NaN,
+      "Source_Note": "IDC 17 Mar 2025"
+    },
+    {
+      "Market": "Enterprise router",
+      "Year": "2024",
+      "Period": "Full-year",
+      "MarketSize_USD_bn": 13.3,
+      "Vendor": "Cisco",
+      "SharePct": NaN,
+      "Rank": NaN,
+      "Source_Note": "IDC — share % not stated in public release; revenue -28.2% FY"
+    },
+    {
+      "Market": "Enterprise router",
+      "Year": "2024",
+      "Period": "Full-year",
+      "MarketSize_USD_bn": 13.3,
+      "Vendor": "H3C",
+      "SharePct": 2.3,
+      "Rank": NaN,
+      "Source_Note": "IDC 17 Mar 2025"
+    },
+    {
+      "Market": "Enterprise router",
+      "Year": "2025",
+      "Period": "Q4 only",
+      "MarketSize_USD_bn": NaN,
+      "Vendor": "Cisco",
+      "SharePct": 30.6,
+      "Rank": NaN,
+      "Source_Note": "IDC blog — Q4 only"
+    },
+    {
+      "Market": "Enterprise router",
+      "Year": "2025",
+      "Period": "Q4 only",
+      "MarketSize_USD_bn": NaN,
+      "Vendor": "Huawei",
+      "SharePct": 30.2,
+      "Rank": NaN,
+      "Source_Note": "IDC blog — Q4 only"
+    },
+    {
+      "Market": "Enterprise WLAN",
+      "Year": "2024",
+      "Period": "Full-year",
+      "MarketSize_USD_bn": 9.4,
+      "Vendor": "Cisco",
+      "SharePct": 39.5,
+      "Rank": 1.0,
+      "Source_Note": "IDC 17 Mar 2025; $3.7bn"
+    },
+    {
+      "Market": "Enterprise WLAN",
+      "Year": "2024",
+      "Period": "Full-year",
+      "MarketSize_USD_bn": 9.4,
+      "Vendor": "HPE Aruba",
+      "SharePct": 15.2,
+      "Rank": 2.0,
+      "Source_Note": "IDC 17 Mar 2025; $1.4bn"
+    },
+    {
+      "Market": "Enterprise WLAN",
+      "Year": "2024",
+      "Period": "Full-year",
+      "MarketSize_USD_bn": 9.4,
+      "Vendor": "Huawei",
+      "SharePct": 9.0,
+      "Rank": 3.0,
+      "Source_Note": "IDC 17 Mar 2025; $0.85bn"
+    },
+    {
+      "Market": "Enterprise WLAN",
+      "Year": "2024",
+      "Period": "Full-year",
+      "MarketSize_USD_bn": 9.4,
+      "Vendor": "Juniper",
+      "SharePct": 5.1,
+      "Rank": NaN,
+      "Source_Note": "IDC 17 Mar 2025; $0.48bn"
+    },
+    {
+      "Market": "Enterprise WLAN",
+      "Year": "2025",
+      "Period": "Full-year",
+      "MarketSize_USD_bn": 10.5,
+      "Vendor": "Cisco",
+      "SharePct": 37.2,
+      "Rank": 1.0,
+      "Source_Note": "IDC Mar 2026; $3.9bn"
+    },
+    {
+      "Market": "Enterprise WLAN",
+      "Year": "2025",
+      "Period": "Full-year",
+      "MarketSize_USD_bn": 10.5,
+      "Vendor": "HPE (incl. Juniper)",
+      "SharePct": 19.7,
+      "Rank": 2.0,
+      "Source_Note": "IDC Mar 2026; $2.0bn"
+    },
+    {
+      "Market": "Enterprise WLAN",
+      "Year": "2025",
+      "Period": "Full-year",
+      "MarketSize_USD_bn": 10.5,
+      "Vendor": "Huawei",
+      "SharePct": 9.6,
+      "Rank": NaN,
+      "Source_Note": "IDC Mar 2026; $1.0bn"
+    },
+    {
+      "Market": "Network firewall / security appliance",
+      "Year": "2024",
+      "Period": "Q4 only",
+      "MarketSize_USD_bn": 5.06,
+      "Vendor": "Fortinet",
+      "SharePct": 18.95,
+      "Rank": 1.0,
+      "Source_Note": "IDC 6 Mar 2025; $959m; Q4 only"
+    },
+    {
+      "Market": "Network firewall / security appliance",
+      "Year": "2024",
+      "Period": "Q4 only",
+      "MarketSize_USD_bn": 5.06,
+      "Vendor": "Palo Alto Networks",
+      "SharePct": 18.71,
+      "Rank": 1.0,
+      "Source_Note": "IDC 6 Mar 2025; $947m; Q4 only, tied 1st"
+    },
+    {
+      "Market": "Network firewall / security appliance",
+      "Year": "2024",
+      "Period": "Q4 only",
+      "MarketSize_USD_bn": 5.06,
+      "Vendor": "Cisco",
+      "SharePct": 11.44,
+      "Rank": 3.0,
+      "Source_Note": "IDC 6 Mar 2025; $579m; Q4 only"
+    }
+  ],
+  "products": [
+    {
+      "Vendor": "Cisco",
+      "Product": "Catalyst 9300/9300X",
+      "Category": "Switch (campus access/distribution)"
+    },
+    {
+      "Vendor": "Cisco",
+      "Product": "Catalyst 9500/9600",
+      "Category": "Switch (campus core)"
+    },
+    {
+      "Vendor": "Cisco",
+      "Product": "Nexus 9000",
+      "Category": "Switch (data centre)"
+    },
+    {
+      "Vendor": "Cisco",
+      "Product": "Catalyst 8000 / ASR 1000",
+      "Category": "Router"
+    },
+    {
+      "Vendor": "Cisco",
+      "Product": "Secure Firewall 3100/4200 (ex-Firepower)",
+      "Category": "Firewall"
+    },
+    {
+      "Vendor": "Cisco",
+      "Product": "Catalyst 9100 / CW9170 Wi-Fi 7 AP; Meraki MR",
+      "Category": "Wireless AP"
+    },
+    {
+      "Vendor": "Huawei",
+      "Product": "CloudEngine S16700 / S12700E",
+      "Category": "Switch (campus core)"
+    },
+    {
+      "Vendor": "Huawei",
+      "Product": "CloudEngine 16800",
+      "Category": "Switch (data centre)"
+    },
+    {
+      "Vendor": "Huawei",
+      "Product": "NetEngine 8000 / AR8000",
+      "Category": "Router"
+    },
+    {
+      "Vendor": "Huawei",
+      "Product": "HiSecEngine USG6600 / USG12000 AI Firewall",
+      "Category": "Firewall"
+    },
+    {
+      "Vendor": "Huawei",
+      "Product": "AirEngine 8771-X1T / 6776 (Wi-Fi 7)",
+      "Category": "Wireless AP"
+    },
+    {
+      "Vendor": "Juniper Networks",
+      "Product": "MX Series",
+      "Category": "Router"
+    },
+    {
+      "Vendor": "Juniper Networks",
+      "Product": "PTX Series",
+      "Category": "Router (core/transport)"
+    },
+    {
+      "Vendor": "Juniper Networks",
+      "Product": "QFX Series",
+      "Category": "Switch (data centre)"
+    },
+    {
+      "Vendor": "Juniper Networks",
+      "Product": "EX Series",
+      "Category": "Switch (campus)"
+    },
+    {
+      "Vendor": "Juniper Networks",
+      "Product": "SRX Series",
+      "Category": "Firewall"
+    },
+    {
+      "Vendor": "Juniper Networks",
+      "Product": "Mist AP45/AP43",
+      "Category": "Wireless AP"
+    },
+    {
+      "Vendor": "HPE Aruba",
+      "Product": "CX 6300 / 6400",
+      "Category": "Switch (campus)"
+    },
+    {
+      "Vendor": "HPE Aruba",
+      "Product": "CX 8325 / 8360",
+      "Category": "Switch (data centre)"
+    },
+    {
+      "Vendor": "HPE Aruba",
+      "Product": "CX 10000 (DPU, with firewall)",
+      "Category": "Switch / Firewall"
+    },
+    {
+      "Vendor": "HPE Aruba",
+      "Product": "AP 730 / 750 (Wi-Fi 7)",
+      "Category": "Wireless AP"
+    },
+    {
+      "Vendor": "HPE Aruba",
+      "Product": "EdgeConnect SD-WAN",
+      "Category": "Router (SD-WAN)"
+    },
+    {
+      "Vendor": "Fortinet",
+      "Product": "FortiGate 600F / 1800F / 4800F",
+      "Category": "Firewall"
+    },
+    {
+      "Vendor": "Fortinet",
+      "Product": "FortiSwitch 600 / 1000 series",
+      "Category": "Switch"
+    },
+    {
+      "Vendor": "Fortinet",
+      "Product": "FortiAP 441K / 443K (Wi-Fi 7)",
+      "Category": "Wireless AP"
+    },
+    {
+      "Vendor": "Fortinet",
+      "Product": "FortiGate SD-WAN (firewall-based)",
+      "Category": "Router function — no standalone router line"
+    },
+    {
+      "Vendor": "Palo Alto Networks",
+      "Product": "PA-5400 / PA-7000 Series",
+      "Category": "Firewall"
+    },
+    {
+      "Vendor": "Palo Alto Networks",
+      "Product": "VM-Series / CN-Series",
+      "Category": "Firewall (virtual/container)"
+    },
+    {
+      "Vendor": "Palo Alto Networks",
+      "Product": "Prisma SD-WAN",
+      "Category": "Router (SD-WAN)"
+    },
+    {
+      "Vendor": "Palo Alto Networks",
+      "Product": "Prisma Access (SASE)",
+      "Category": "Security platform — no switch or wireless AP product"
+    },
+    {
+      "Vendor": "Dell Technologies",
+      "Product": "PowerSwitch Z9864F-ON (800G)",
+      "Category": "Switch (data centre spine)"
+    },
+    {
+      "Vendor": "Dell Technologies",
+      "Product": "PowerSwitch Z9432F-ON",
+      "Category": "Switch (data centre)"
+    },
+    {
+      "Vendor": "Dell Technologies",
+      "Product": "PowerSwitch S5248F-ON",
+      "Category": "Switch (data centre leaf)"
+    },
+    {
+      "Vendor": "Dell Technologies",
+      "Product": "PowerSwitch N3248X-ON",
+      "Category": "Switch (campus/edge)"
+    },
+    {
+      "Vendor": "Dell Technologies",
+      "Product": "—",
+      "Category": "No firewall, router or wireless AP flagship"
+    },
+    {
+      "Vendor": "Extreme Networks",
+      "Product": "ExtremeSwitching 5520 / 5420",
+      "Category": "Switch (campus edge/aggregation)"
+    },
+    {
+      "Vendor": "Extreme Networks",
+      "Product": "ExtremeSwitching 7520 / 7720",
+      "Category": "Switch (core/data centre)"
+    },
+    {
+      "Vendor": "Extreme Networks",
+      "Product": "AP5020 (Wi-Fi 7)",
+      "Category": "Wireless AP"
+    },
+    {
+      "Vendor": "Extreme Networks",
+      "Product": "AP4020 (Wi-Fi 7)",
+      "Category": "Wireless AP"
+    },
+    {
+      "Vendor": "Extreme Networks",
+      "Product": "SLX 9540",
+      "Category": "Switch Router"
+    },
+    {
+      "Vendor": "Extreme Networks",
+      "Product": "—",
+      "Category": "No standalone firewall; security via Fabric/ExtremeCloud IQ"
+    }
+  ],
+  "egypt_relevance": [
+    {
+      "Vendor": "Cisco",
+      "Item": "MoU with Egypt Ministry of Communications and IT to expand AI use across government and priority sectors, with PM Mostafa Madbouly and CEO Chuck Robbins",
+      "Date_Note": "Ahram Online — date not verified in source, do not state a date",
+      "Source_URL": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=575694"
+    },
+    {
+      "Vendor": "Cisco",
+      "Item": "EGPC–Cisco framework agreement to support digital transformation and secure petroleum-sector infrastructure, EGYPS 2023",
+      "Date_Note": "15 Feb 2023",
+      "Source_URL": "https://www.petroleum.gov.eg/en/media-center/news/news-pages/Pages/mop_15022023_05.aspx"
+    },
+    {
+      "Vendor": "Cisco",
+      "Item": "Cisco Networking Academy partnership with Ain Shams University (first Cisco Academy on a university campus, Faculty of Business)",
+      "Date_Note": "Ain Shams University",
+      "Source_URL": "https://www.asu.edu.eg/related-news/Cyber?page=3"
+    },
+    {
+      "Vendor": "Huawei",
+      "Item": "EMC (Egyptian Maintenance Company) – Huawei Technologies Egypt MoU on ICT infrastructure for digital transformation in oil & gas, EGYPS 2023",
+      "Date_Note": "15 Feb 2023",
+      "Source_URL": "https://www.petroleum.gov.eg/en/media-center/news/news-pages/Pages/mop_15022023_05.aspx"
+    },
+    {
+      "Vendor": "Huawei",
+      "Item": "Huawei Egypt Partner Summit 2026, Four Seasons Nile Plaza, Cairo; Huawei Academy at Ain Shams University honoured",
+      "Date_Note": "2026",
+      "Source_URL": "https://www.asu.edu.eg/related-news/Cyber?page=3"
+    },
+    {
+      "Vendor": "Huawei",
+      "Item": "EMEA revenue CNY 161,356m in 2025 vs CNY 148,355m in 2024 (EMEA total, not Egypt-specific)",
+      "Date_Note": "Huawei 2025 Annual Report, verified live 2026-12-02",
+      "Source_URL": "https://www.huawei.com/en/annual-report/2025"
+    },
+    {
+      "Vendor": "HPE Aruba",
+      "Item": "HPE Aruba Networking at 2024 EMEA Stakeholder Conference (Hospitality & Real Estate), Dubai, showcasing Wi-Fi 7 — indicative only",
+      "Date_Note": "5-7 Nov 2024",
+      "Source_URL": "Social-media summary in search results; no primary press release retrieved"
+    },
+    {
+      "Vendor": "Juniper Networks",
+      "Item": "No Egypt-specific public source found",
+      "Date_Note": "—",
+      "Source_URL": "—"
+    },
+    {
+      "Vendor": "Fortinet",
+      "Item": "No Egypt-specific public source found",
+      "Date_Note": "—",
+      "Source_URL": "—"
+    },
+    {
+      "Vendor": "Palo Alto Networks",
+      "Item": "No Egypt-specific public source found",
+      "Date_Note": "—",
+      "Source_URL": "—"
+    },
+    {
+      "Vendor": "Dell Technologies",
+      "Item": "No Egypt-specific public source found",
+      "Date_Note": "—",
+      "Source_URL": "—"
+    },
+    {
+      "Vendor": "Extreme Networks",
+      "Item": "No Egypt-specific public source found",
+      "Date_Note": "—",
+      "Source_URL": "—"
+    }
+  ],
+  "sources": [
+    {
+      "SourceID": "S1",
+      "Source": "Huawei 2025 Annual Report",
+      "URL": "https://www.huawei.com/en/annual-report/2025",
+      "Note": "Verified live 2026-12-02, publ. 31 Mar 2026"
+    },
+    {
+      "SourceID": "S2",
+      "Source": "IDC Ethernet Switch Tracker 4Q24",
+      "URL": "https://www.idc.com/resource-center/press-releases/idcs-worldwide-quarterly-ethernet-switch-tracker-shows-double-digit-increases-in-4q24-fueled-by-datacenter-demand-despite-13-3-year-over-year-growth-in-4q24-overall-market-declined-5-4-for/",
+      "Note": "Verified live 2026-12-02, 17 Mar 2025"
+    },
+    {
+      "SourceID": "S3",
+      "Source": "IDC WLAN Tracker 4Q24",
+      "URL": "https://www.idc.com/resource-center/press-releases/enterprise-wlan-market-grew-3-2-in-fourth-quarter-of-2024-according-to-idc-worldwide-wlan-tracker-adoption-of-wi-fi-6e-and-wi-fi-7-standards-drive-growth/",
+      "Note": "Verified live 2026-12-02, 17 Mar 2025"
+    },
+    {
+      "SourceID": "S4",
+      "Source": "IDC Security Appliance Tracker 4Q24",
+      "URL": "https://www.idc.com/resource-center/press-releases/steady-and-resilient-security-appliance-market-grows-1-5-to-5-1b-in-4q24-with-emea-leading-at-12-4-and-global-shipments-up-2-7-according-to-idc/",
+      "Note": "Verified live 2026-12-02, 6 Mar 2025"
+    },
+    {
+      "SourceID": "S5",
+      "Source": "StockAnalysis / Macrotrends (10-K-derived aggregators)",
+      "URL": "https://stockanalysis.com/stocks/hpe/revenue/",
+      "Note": "Index — figures derived from SEC 10-K XBRL"
+    },
+    {
+      "SourceID": "S6",
+      "Source": "Huawei 2024 / 2023 Annual Reports",
+      "URL": "https://www.huawei.com/en/annual-report/2024",
+      "Note": "Index"
+    }
+  ]
+}

@@ -40,8 +40,8 @@ Agent: Total Revenue in 2026: 11,644,000 EGP
   for definitions — never a substitute for executed queries
 - **Security**: read-only DAX allowlist, result-size + timeout limits,
   prompt-injection guard, env-only credentials, RLS respected
-- **LLM abstraction**: OpenAI-compatible, Ollama (local), or a labelled
-  deterministic RuleBased fallback for offline/test mode
+- **LLM abstraction**: Google Gemini, OpenAI-compatible, Ollama (local),
+  or a labelled deterministic RuleBased fallback for offline/test mode
 - **UI**: Streamlit chat (history, DAX viewer, result tables + charts,
   model settings) + FastAPI backend
 
