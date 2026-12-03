@@ -1,0 +1,13 @@
+ProductID,ProductName,Category,UnitPrice,UnitCost
+P01,Laptop Pro 14,Laptops,18500,14200
+P02,Laptop Air 13,Laptops,14900,11300
+P03,Desktop Workstation,Desktops,22000,16900
+P04,Desktop Office,Desktops,12500,9400
+P05,Monitor 27in 4K,Monitors,6800,4900
+P06,Monitor 24in FHD,Monitors,3200,2300
+P07,Mechanical Keyboard,Accessories,1450,900
+P08,Wireless Mouse,Accessories,650,380
+P09,USB-C Dock,Accessories,2100,1300
+P10,Network Switch 24p,Networking,8900,6400
+P11,Wi-Fi Router AX,Networking,3400,2400
+P12,External SSD 1TB,Storage,2750,1900

@@ -1,0 +1,41 @@
+CustomerID,CustomerName,Segment,Region
+C01,Customer 01,Enterprise,Cairo
+C02,Customer 02,SMB,Giza
+C03,Customer 03,Consumer,Alexandria
+C04,Customer 04,Enterprise,Delta
+C05,Customer 05,SMB,Upper Egypt
+C06,Customer 06,Consumer,Cairo
+C07,Customer 07,Enterprise,Giza
+C08,Customer 08,SMB,Alexandria
+C09,Customer 09,Consumer,Delta
+C10,Customer 10,Enterprise,Upper Egypt
+C11,Customer 11,SMB,Cairo
+C12,Customer 12,Consumer,Giza
+C13,Customer 13,Enterprise,Alexandria
+C14,Customer 14,SMB,Delta
+C15,Customer 15,Consumer,Upper Egypt
+C16,Customer 16,Enterprise,Cairo
+C17,Customer 17,SMB,Giza
+C18,Customer 18,Consumer,Alexandria
+C19,Customer 19,Enterprise,Delta
+C20,Customer 20,SMB,Upper Egypt
+C21,Customer 21,Consumer,Cairo
+C22,Customer 22,Enterprise,Giza
+C23,Customer 23,SMB,Alexandria
+C24,Customer 24,Consumer,Delta
+C25,Customer 25,Enterprise,Upper Egypt
+C26,Customer 26,SMB,Cairo
+C27,Customer 27,Consumer,Giza
+C28,Customer 28,Enterprise,Alexandria
+C29,Customer 29,SMB,Delta
+C30,Customer 30,Consumer,Upper Egypt
+C31,Customer 31,Enterprise,Cairo
+C32,Customer 32,SMB,Giza
+C33,Customer 33,Consumer,Alexandria
+C34,Customer 34,Enterprise,Delta
+C35,Customer 35,SMB,Upper Egypt
+C36,Customer 36,Consumer,Cairo
+C37,Customer 37,Enterprise,Giza
+C38,Customer 38,SMB,Alexandria
+C39,Customer 39,Consumer,Delta
+C40,Customer 40,Enterprise,Upper Egypt
